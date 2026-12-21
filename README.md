@@ -5,9 +5,8 @@ Code and dataset for paper [DDHRNet: A dual-stream high resolution network: Deep
 
 
 ## Latest
+- 👋Release of the Pohang Large-Resolution Datasets. [Google Drive](https://drive.google.com/drive/folders/150hnKuWZ9lnKSZ_uE4ewQ7l_v9onuomn?usp=drive_link)
 - ⏳Due to various issues, such as data governance, please contact boren@xidian.edu.cn if necessary.
-- ✨Release of the Xian, Pohang and Shandong Large-Resolution Datasets.
-
 ---
 
 ## Code
@@ -17,7 +16,7 @@ The Dual_stream Deep High-resolution Net (DDHRNet) model is avaliable in DDHRNet
 
 The discription of the dataset will be found in our paper.
 
-Data is avaliable: [Google Drive](https://drive.google.com/file/d/1DAojDL2IjuJjW5fJLFCxj0cPqNOdHRzI/view?usp=sharing) and [Baidu Drive](https://pan.baidu.com/s/16-wNSiho5_x_Oh8g_0109w?pwd=n94h)(extract code：n94h)
+Data is avaliable: [Google Drive](https://drive.google.com/drive/folders/150hnKuWZ9lnKSZ_uE4ewQ7l_v9onuomn?usp=drive_link) and [Baidu Drive](https://pan.baidu.com/s/16-wNSiho5_x_Oh8g_0109w?pwd=n94h)(extract code：n94h)
 
 Use DDHRNet_code/tools/create_data_list.py to create data list
 
